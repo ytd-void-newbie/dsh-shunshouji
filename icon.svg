@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="顺手记">
+  <rect x="6" y="6" width="52" height="52" rx="14" fill="#f2c14e"/>
+  <path d="M22 19h13l8 8v18a2 2 0 0 1-2 2H22a2 2 0 0 1-2-2V21a2 2 0 0 1 2-2z" fill="#fff8e6" stroke="#8a6116" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M35 19v8h8" fill="none" stroke="#8a6116" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M26 34h12M26 40h8" stroke="#8a6116" stroke-width="2" stroke-linecap="round"/>
+</svg>
